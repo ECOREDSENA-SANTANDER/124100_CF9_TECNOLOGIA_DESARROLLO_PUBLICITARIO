@@ -11,13 +11,14 @@
       .col-sm-12.col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/temas/tema9/img1.png')
       .col-sm-12.col-lg-8
-        p.mb-4 Por lo anterior, a continuación, se estudiarán algunas figuras retóricas o literarias que con un buen manejo pueden significar un recurso de inmenso valor para el diseño del mensaje publicitario y la diferencia entre un eslogan de medianas características y otro que represente mayor poder persuasivo o convincente. Pero antes, es bueno saber que las figuras retóricas se han utilizado en la literatura para hacer más ricos, entretenidos y versátiles los textos, para que el lector tenga diferentes sensaciones y viva una atmósfera específica. 
-        p.mb-0 Estas técnicas de escritura también direccionan el estilo del autor y hacen que sus obras tengan ese toque característico. #[b Sin embargo, la función principal de las figuras literarias es permitir a quien los ve el uso de la imaginación con fines didácticos, ] maximizando la comprensión de lo que está leyendo al realizar comparativos con otras situaciones o poner en diferentes contextos un aspecto en particular. La publicidad ha sabido explotar este tipo de recursos para el desarrollo de mensajes memorables y que, por encima del aspecto comercial, exaltan los beneficios de un producto o servicio.
+        p.mb-4 Por lo anterior, a continuación, se estudiarán algunas figuras retóricas o literarias que, con un buen manejo, pueden significar un recurso de inmenso valor para el diseño del mensaje publicitario y la diferencia entre un eslogan de medianas características y otro que represente mayor poder persuasivo o convincente. Pero antes, es bueno saber que las figuras retóricas se han utilizado en la literatura para hacer más ricos, entretenidos y versátiles los textos, para que el lector tenga diferentes sensaciones y viva una atmósfera específica. 
+
+        p.mb-0 Estas técnicas de escritura también direccionan el estilo del autor y hacen que sus obras tengan ese toque característico. #[b Sin embargo, la función principal de las figuras literarias es permitir a quien las ve el uso de la imaginación con fines didácticos], maximizando la comprensión de lo que está leyendo al realizar comparativos con otras situaciones o poner en diferentes contextos un aspecto en particular. La publicidad ha sabido explotar este tipo de recursos para el desarrollo de mensajes memorables y que, por encima del aspecto comercial, exaltan los beneficios de un producto o servicio.
     
     Separador  
     #t_9_1.titulo-segundo.color-secundario(data-aos="zoom-in-left")
       h2 9.1 Principales figuras retóricas utilizadas en la publicidad
-    p.mb-5(data-aos="zoom-in-left") A continuación, se indican las figuras retóricas más utilizadas en la publicidad, relacionando algunos ejemplos escritos y visuales que se destacan. Lo cual, es basado en el sitio web Retoricas.com (2009) y la recopilación que hace la profesora de lenguaje y comunicación Mónica San Martín:
+    p.mb-5(data-aos="zoom-in-left") A continuación, se indican las figuras retóricas más utilizadas en la publicidad, relacionando algunos ejemplos escritos y visuales que se destacan. Lo cual es basado en el sitio web Retoricas.com (2009) y la recopilación que hace la profesora de lenguaje y comunicación Mónica San Martín:
     .bg1.px-5.px-sm-0.pt-4.pb-4.mb-5(data-aos="zoom-in-left")
       SlyderA(tipo="b")
         .py-3.bg2.px-5
@@ -85,7 +86,7 @@
           .row
             .col-sm-12.col-lg-7.mb-0.mt-5
               .h4 Hipérbole:
-              p Figura retórica consistente en ofrecer una visión desproporcionada de una realidad, amplificándola o disminuyéndola, es exageración. El poeta desea dar a sus palabras una mayor intensidad o emoción. #[b La hipérbole se concreta en el uso de términos enfáticos y expresiones exageradas. ] Este procedimiento es utilizado con frecuencia en el lenguaje coloquial y en la propaganda. En esta última se produce una comunicación encomiástica (alabanza) desmesurada con el fin de provocar en el oyente la adhesión a su mensaje, en el que todo se revela como “excepcional”, “extraordinario”, “colosal”, “fantástico”, etc. 
+              p Figura retórica consistente en ofrecer una visión desproporcionada de una realidad, amplificándola o disminuyéndola; es exageración. El poeta desea dar a sus palabras una mayor intensidad o emoción. #[b La hipérbole se concreta en el uso de términos enfáticos y expresiones exageradas. ] Este procedimiento es utilizado con frecuencia en el lenguaje coloquial y en la propaganda. En esta última se produce una comunicación encomiástica (alabanza) desmesurada con el fin de provocar en el oyente la adhesión a su mensaje, en el que todo se revela como “excepcional”, “extraordinario”, “colosal”, “fantástico”, etc. 
               a.boton.color-acento-botones.indicador__container(@click="modal2 = true")
                 span.fw-bold.px-5 Ejemplo
                 .indicador--click(v-if="mostrarIndicador") 
@@ -103,7 +104,7 @@
             .col-sm-12.col-lg-9.mb-0.mt-5
               .h4  Metáfora: 
               p Es una identificación de un objeto con otro en virtud de una relación de semejanza que hay entre ellos; es decir, una comparación. Desde la retórica grecolatina (Aristóteles, Quintiliano) se viene considerando la metáfora como una comparación implícita, fundada sobre el principio de la analogía entre dos realidades, diferentes en algunos aspectos y semejantes en otros. 
-              p En toda comparación hay un #[b término real, ] que sirve de punto de partida y un término evocado al que se designa generalmente como #[b imagen]. La retórica contemporánea, a la hora de explicar los mecanismos lingüísticos que están en la base de la construcción metafóricas, centra su interés, más que en el aspecto comparativo, en el hecho previo de la semejanza. En este sentido, la metáfora no es en sus orígenes una figura literaria, sino un fenómeno estrictamente lingüístico que afecta a la vía del conocimiento y designación de las cosas por relaciones de semejanza. 
+              p En toda comparación hay un #[b término real], que sirve de punto de partida, y un término evocado, al que se designa generalmente como #[b imagen]. La retórica contemporánea, a la hora de explicar los mecanismos lingüísticos que están en la base de la construcción metafóricas, centra su interés, más que en el aspecto comparativo, en el hecho previo de la semejanza. En este sentido, la metáfora no es en sus orígenes una figura literaria, sino un fenómeno estrictamente lingüístico que afecta a la vía del conocimiento y designación de las cosas por relaciones de semejanza. 
               a.boton.color-acento-botones.indicador__container(@click="modal3 = true")
                 span.fw-bold.px-5 Ejemplo
                 .indicador--click(v-if="mostrarIndicador")
@@ -170,7 +171,7 @@
           .row
             .col-sm-12.col-lg-8.mb-0.mt-5
               .h4 Ironía: 
-              p Expresión de lo contrario a lo que se piensa de tal forma que por el contexto, el receptor puede reconocer la verdadera intención del emisor. 
+              p Expresión de lo contrario a lo que se piensa, de tal forma que, por el contexto, el receptor puede reconocer la verdadera intención del emisor.  
               ul.lista-ul--separador.mb-0
                 li.mb-0 
                   i.fas.fa-circle.color-circle.mb-0
@@ -252,7 +253,7 @@
           .row
             .col-sm-12.col-lg-7.mb-0.mt-5
               .h4 Repetición: 
-              p Figura retórica consistente en la reiteración de palabras u otros recursos expresivos, es un procedimiento que genera una relevancia poética. En todo poema aparecen elementos reiterativos con esa función: ya sea el acento, las pausas, la aliteración, el isosilabismo, la rima o el estribillo, etc. 
+              p Figura retórica consistente en la reiteración de palabras u otros recursos expresivos; es un procedimiento que genera una relevancia poética. En todo poema aparecen elementos reiterativos con esa función: ya sea el acento, las pausas, la aliteración, el isosilabismo, la rima o el estribillo, etc. 
               ul.lista-ul--separador.mb-0
                 li.mb-0 
                   i.fas.fa-circle.color-circle.mb-0
@@ -319,7 +320,7 @@
           .row
             .col-sm-12.col-lg-7.mb-0.mt-5
               .h4 Epíteto: 
-              p Es el adjetivo, que colocado delante del sustantivo, expresa una cualidad innecesaria o inherente de alguna persona o cosa con fines estéticos.
+              p Es el adjetivo que, colocado delante del sustantivo expresa una cualidad innecesaria o inherente de alguna persona o cosa con fines estéticos.
               ul.lista-ul--separador.mb-0
                 li.mb-0 
                   i.fas.fa-circle.color-circle.mb-0
@@ -486,11 +487,11 @@
               figcaption Nota. Tomada de marca registrada Heineken (s.f.)
     
     
-    p.mb-5(data-aos="zoom-in-left") La redacción de textos publicitarios es una tarea que requiere de mucha práctica y el dominio de varios temas, por ello, un redactor publicitario debe conocer a fondo el producto o servicio para el cual está desarrollando los textos, tener claro el proceso y concepto de la estructura gramatical, así como un amplio léxico y saber combinar las palabras con el fin de generar mensajes efectivos, atractivos y claros. 
+    p.mb-5(data-aos="zoom-in-left") La redacción de textos publicitarios es una tarea que requiere de mucha práctica y el dominio de varios temas; por ello, un redactor publicitario debe conocer a fondo el producto o servicio para el cual está desarrollando los textos, tener claro el proceso y concepto de la estructura gramatical, así como un amplio léxico y saber combinar las palabras con el fin de generar mensajes efectivos, atractivos y claros. 
     .row.justify-content-center.mb-5(data-aos="zoom-in-left")
       .col-sm-12.col-lg-8
         .cajon.color-secundario.p-4.mb-4
-              .mb-0.fw-bold La redacción publicitaria lo es todo, así es como en las imágenes anteriores se puede evidenciar que la presencia de titulares o cuerpos de texto es limitada y en ocasiones casi nula; sin embargo, para llegar a dichas imágenes, de las que se puede concluir que hay mensajes muy claros y contundentes, se partió de textos que reúnen todas las condiciones anteriormente descritas. 
+              .mb-0.fw-bold La redacción publicitaria lo es todo; así es como en las imágenes anteriores se puede observar que la presencia de titulares o cuerpos de texto es limitada y en ocasiones casi nula; sin embargo, para llegar a dichas imágenes, de las que se puede concluir que hay mensajes muy claros y contundentes, se partió de textos que reúnen todas las condiciones anteriormente descritas. 
 
 
     ModalA(:abrir-modal.sync="modal1")

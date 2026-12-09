@@ -24,7 +24,7 @@
           .tarjeta.color-secundario-cus.w-100
             .p-4.text-center
               h4.text-center.mt-4 Escribir con claridad: 
-              p.mb-0 La mayoría de mercados objetivo ignoran los anuncios con lenguaje complejo o en los que tengan que deducir el mensaje, entre más claro y contundente mejor.
+              p.mb-0 La mayoría de mercados objetivo ignoran los anuncios con lenguaje complejo o en los que tengan que deducir el mensaje; entre más claro y contundente, mejor.
 
       .col-sm-12.col-lg-3.mb-cus
         .tarjeta-avatar
@@ -40,7 +40,7 @@
           .tarjeta.color-secundario-cus.w-100
             .p-4.text-center
               h4.text-center.mt-4  Menos, es más: 
-              p.mb-0 No excederse en palabras o elementos innecesarios solo para llenar espacio, decir lo justo para cumplir con los objetivos de la campaña, pero tratar de tener toda la información posible.
+              p.mb-0 No excederse en palabras o elementos innecesarios solo para llenar espacio; decir lo justo para cumplir con los objetivos de la campaña, pero tratar de tener toda la información posible.
 
 </template>
 

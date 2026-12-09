@@ -110,7 +110,7 @@
           
           .row(titulo="Soportar datos")
             .col-sm-12.col-lg-12
-              p.mb-0.pl-cus En muchos anuncios, un dato que parezca increíble puede generar desconfianza en el lector, de ahí la importancia de soportar con documentos y respaldos científicos si es necesario las afirmaciones que se hagan de este tipo.
+              p.mb-0.pl-cus En muchos anuncios un dato que parezca increíble puede generar desconfianza en el lector, de ahí la importancia de soportar con documentos y respaldos científicos, si es necesario, las afirmaciones que se hagan de este tipo.
           
           .row(titulo="Evitar expresiones trilladas y superlativos")
             .col-sm-12.col-lg-12

@@ -175,7 +175,7 @@ export default {
     {
       termino: 'Afiche',
       significado:
-        'galicismo por cartel. La palabra afiche proviene, en su etimología, del latín affictum que se refiere a algo pegado o adherido. De allí  pasó al francés affiche con el mismo significado. ',
+        'galicismo por cartel. La palabra afiche proviene, en su etimología, del latín <i>affictum</i>, que se refiere a algo pegado o adherido. De allí  pasó al francés affiche con el mismo significado. ',
     },
     {
       termino: 'Animación',
@@ -190,7 +190,7 @@ export default {
     {
       termino: '<i>Call To Action</i>',
       significado:
-        'por sus siglas en inglés se refiere a “llamada a la acción” y es un término que se utiliza en la publicidad y hace referencia a una acción que genera una respuesta inmediata.',
+        'por sus siglas en inglés, se refiere a “llamada a la acción” y es un término que se utiliza en la publicidad y hace referencia a una acción que genera una respuesta inmediata.',
     },
     {
       termino: 'Corrector',
@@ -278,11 +278,9 @@ export default {
     },
     {
       referencia: 'Reimers Design. (s.f.). Pequeño diccionario del diseñador.',
-      link: 'https://cutt.ly/VyDzeWh',
     },
     {
       referencia: 'Retoricas.com (2009). Las figuras retóricas',
-      link: 'https://www.retoricas.com/ ',
     },
     {
       referencia: 'Vila, F. (2013). Comunicación estratégica. Editorial UOC.',
@@ -312,40 +310,40 @@ export default {
           nombre: 'Rafael Neftalí Lizcano Reyes',
           cargo: 'Asesor metodológico y pedagógico',
           centro:
-            'Regional Santander - Centro Industrial del Diseño y la Manufactura',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Manuel Augusto Arias López',
           cargo: 'Instructor - experto temático',
-          centro: 'Regional Quindío - Centro de Comercio y Servicios',
+          centro: 'Centro de Comercio y Servicios - Regional Quindío ',
         },
         {
           nombre: 'Andrés Felipe Velandia Espitia',
           cargo: 'Diseñador instruccional',
-          centro: 'Regional Distrito Capital - Centro de Diseño y Metrología',
+          centro: 'Centro de Diseño y Metrología - Regional Distrito Capital ',
         },
         {
           nombre: 'Vilma Lucía Perilla Méndez',
           cargo: 'Evaluadora instruccional',
           centro:
-            'Regional Distrito Capital - Centro para la Industria y la Comunicación Gráfica ',
+            'Centro para la Industria y la Comunicación Gráfica  - Regional Distrito Capital ',
         },
         {
           nombre: 'Julieth Paola Vital López',
           cargo: 'Correctora de estilo',
           centro:
-            'Regional Distrito Capital - Centro para la Industria y la Comunicación Gráfica',
+            'Centro para la Industria y la Comunicación Gráfica - Regional Distrito Capital ',
         },
         {
           nombre: 'José Gabriel Ortiz Abella',
           cargo: 'Corrector de estilo',
           centro:
-            'Regional Distrito Capital - Centro para la Industria y la Comunicación Gráfica',
+            'Centro para la Industria y la Comunicación Gráfica - Regional Distrito Capital ',
         },
         {
           nombre: 'Carolina Jiménez Suescun',
           cargo: 'Evaluadora instruccional',
-          centro: 'Regional Santander - Centro Agroturístico',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
     },
@@ -355,17 +353,17 @@ export default {
         {
           nombre: 'Yuly Andrea Rey Quiñonez',
           cargo: 'Diseñadora web',
-          centro: 'Regional Santander - Centro Agroturístico',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Lizeth Karina Manchego Suarez',
           cargo: 'Desarrolladora <i>full-stack</i>',
-          centro: 'Regional Santander - Centro Agroturístico',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Maria Alejandra Vera Briceño',
           cargo: 'Animadora y productora multimedia',
-          centro: 'Regional Santander - Centro Agroturístico',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
     },
@@ -375,12 +373,12 @@ export default {
         {
           nombre: 'Yineth Ibette González Quintero',
           cargo: 'Validadora de recursos educativos digitales',
-          centro: 'Regional Santander - Centro Agroturístico',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Erika Fernanda Mejía Pinzón',
           cargo: 'Evaluadora para contenidos inclusivos y accesibles',
-          centro: 'Regional Santander - Centro Agroturístico',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
     },
